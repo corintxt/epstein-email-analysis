@@ -2,3 +2,7 @@
 /TEXT
 /emails
 /processed
+
+# Credentials
+.env
+*.json
